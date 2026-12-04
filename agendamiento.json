@@ -1,0 +1,338 @@
+{
+  "servicios": [
+    {
+      "id": 1,
+      "nombreservicio": "Corte Clasico y Moderno",
+      "descripcion": "Lavado purificante, asesoria de imagen, cortea tijera\/maquina y peinado final",
+      "precio": 18,
+      "tiempo": 40,
+      "estatus": 0,
+      "created_at": "2026-10-15 20:04:08",
+      "updated_at": "2026-10-29 00:53:50"
+    },
+    {
+      "id": 2,
+      "nombreservicio": "Arreglo de Barba con Toalla Caliente",
+      "descripcion": "Perfilado con navaja recta tradicional, vaporizado facial y aceites nutritivos",
+      "precio": 14,
+      "tiempo": 30,
+      "estatus": 1,
+      "created_at": "2026-10-15 20:04:08",
+      "updated_at": "2026-10-15 20:04:08"
+    },
+    {
+      "id": 3,
+      "nombreservicio": "Paquete Completo \"Imperium VIP\"",
+      "descripcion": "Corte + Perfilado de barba + Exfoliacion facial + Bebida de cortesia de la casa",
+      "precio": 28,
+      "tiempo": 65,
+      "estatus": 1,
+      "created_at": "2026-10-15 20:04:08",
+      "updated_at": "2026-10-15 20:04:08"
+    },
+    {
+      "id": 4,
+      "nombreservicio": "Skin Fade \/ Degradado",
+      "descripcion": "Corte con degradado al ras (cero o navaja) y conexi\u00f3n con la parte superior",
+      "precio": 20,
+      "tiempo": 45,
+      "estatus": 1,
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 5,
+      "nombreservicio": "Afeitado Cl\u00e1sico Real",
+      "descripcion": "Afeitado total a navaja libre con espuma caliente, masaje y loci\u00f3n aftershave",
+      "precio": 15,
+      "tiempo": 35,
+      "estatus": 1,
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 6,
+      "nombreservicio": "Corte Infantil",
+      "descripcion": "Corte de cabello especializado para ni\u00f1os, incluye peinado y gel\/cera",
+      "precio": 12,
+      "tiempo": 30,
+      "estatus": 1,
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 7,
+      "nombreservicio": "Limpieza Facial Express",
+      "descripcion": "Mascarilla de carb\u00f3n activado, exfoliaci\u00f3n profunda y crema hidratante",
+      "precio": 22,
+      "tiempo": 35,
+      "estatus": 1,
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 8,
+      "nombreservicio": "Camuflaje de Canas",
+      "descripcion": "Aplicaci\u00f3n de tinte semipermanente para oscurecer canas en cabello o barba",
+      "precio": 25,
+      "tiempo": 45,
+      "estatus": 1,
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 9,
+      "nombreservicio": "Dise\u00f1o y Perfilado de Cejas",
+      "descripcion": "Limpieza, simetr\u00eda y perfilado de cejas utilizando t\u00e9cnica de navaja",
+      "precio": 8,
+      "tiempo": 15,
+      "estatus": 1,
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 10,
+      "nombreservicio": "Decoloraci\u00f3n y Mechas",
+      "descripcion": "Servicio de colorimetr\u00eda para efectos modernos o platinados",
+      "precio": 45,
+      "tiempo": 120,
+      "estatus": 0,
+      "created_at": null,
+      "updated_at": null
+    }
+  ],
+  "barberos": [
+    {
+      "id": 1,
+      "codigo": "BRB-01",
+      "nombre": "Alejandro Maga\u00f1a",
+      "especialidad": "Cortes Cl\u00e1sicos y Tijera",
+      "experiencia": "8 a\u00f1os",
+      "turno": "Matutino",
+      "calificacion": "4.9",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 2,
+      "codigo": "BRB-02",
+      "nombre": "Roberto Dom\u00ednguez",
+      "especialidad": "Skin Fade y Dise\u00f1os",
+      "experiencia": "5 a\u00f1os",
+      "turno": "Vespertino",
+      "calificacion": "4.8",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 3,
+      "codigo": "BRB-03",
+      "nombre": "Daniel Pech Novelo",
+      "especialidad": "Ritual de Barba y Navaja",
+      "experiencia": "10 a\u00f1os",
+      "turno": "Completo",
+      "calificacion": "5.0",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 4,
+      "codigo": "BRB-04",
+      "nombre": "Fernando Castillo",
+      "especialidad": "Skin Fade y Dise\u00f1os",
+      "experiencia": "4 a\u00f1os",
+      "turno": "Matutino",
+      "calificacion": "4.7",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 5,
+      "codigo": "BRB-05",
+      "nombre": "Mauricio Cetina",
+      "especialidad": "Cortes Cl\u00e1sicos y Tijera",
+      "experiencia": "7 a\u00f1os",
+      "turno": "Vespertino",
+      "calificacion": "4.9",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 6,
+      "codigo": "BRB-06",
+      "nombre": "Jorge Luis Basto",
+      "especialidad": "Colorimetr\u00eda y Textura",
+      "experiencia": "6 a\u00f1os",
+      "turno": "Completo",
+      "calificacion": "4.8",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 7,
+      "codigo": "BRB-07",
+      "nombre": "H\u00e9ctor C\u00e1mara",
+      "especialidad": "Ritual de Barba y Navaja",
+      "experiencia": "9 a\u00f1os",
+      "turno": "Matutino",
+      "calificacion": "5.0",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 8,
+      "codigo": "BRB-08",
+      "nombre": "Emiliano V\u00e1zquez",
+      "especialidad": "Cuidado Facial y Spa",
+      "experiencia": "3 a\u00f1os",
+      "turno": "Vespertino",
+      "calificacion": "4.6",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 9,
+      "codigo": "BRB-09",
+      "nombre": "Ricardo G\u00f3ngora",
+      "especialidad": "Skin Fade y Dise\u00f1os",
+      "experiencia": "6 a\u00f1os",
+      "turno": "Completo",
+      "calificacion": "4.9",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 10,
+      "codigo": "BRB-10",
+      "nombre": "Sebasti\u00e1n Canto",
+      "especialidad": "Cortes Cl\u00e1sicos y Tijera",
+      "experiencia": "5 a\u00f1os",
+      "turno": "Matutino",
+      "calificacion": "4.8",
+      "created_at": null,
+      "updated_at": null
+    }
+  ],
+  "reservacions": [
+    {
+      "id": 1,
+      "nombre": "Magdiel",
+      "telefono": "+529971346328",
+      "fecha": "2026-10-29",
+      "hora": "09:00:00",
+      "estado": "pendiente",
+      "servicios_id": 2,
+      "estatus": 0,
+      "created_at": "2026-10-30 15:55:11",
+      "updated_at": "2026-10-30 15:55:11"
+    },
+    {
+      "id": 2,
+      "nombre": "Carlos",
+      "telefono": "9999999999999",
+      "fecha": "2026-10-20",
+      "hora": "17:18:00",
+      "estado": "pendiente",
+      "servicios_id": 2,
+      "estatus": 0,
+      "created_at": "2026-10-30 18:18:40",
+      "updated_at": "2026-10-30 18:18:40"
+    },
+    {
+      "id": 3,
+      "nombre": "Roberto Chan",
+      "telefono": "9995551234",
+      "fecha": "2026-11-03",
+      "hora": "14:00:00",
+      "estado": "Completada",
+      "servicios_id": 3,
+      "estatus": 1,
+      "created_at": "2026-11-02 16:05:14",
+      "updated_at": "2026-11-02 16:05:14"
+    },
+    {
+      "id": 4,
+      "nombre": "Luis Aguilar",
+      "telefono": "9991112222",
+      "fecha": "2026-11-04",
+      "hora": "09:00:00",
+      "estado": "Confirmada",
+      "servicios_id": 4,
+      "estatus": 1,
+      "created_at": "2026-11-02 16:05:14",
+      "updated_at": "2026-11-02 16:05:14"
+    },
+    {
+      "id": 5,
+      "nombre": "Fernando Canto",
+      "telefono": "9973334444",
+      "fecha": "2026-11-04",
+      "hora": "16:00:00",
+      "estado": "Cancelada",
+      "servicios_id": 5,
+      "estatus": 0,
+      "created_at": "2026-11-02 16:05:14",
+      "updated_at": "2026-11-02 16:05:14"
+    },
+    {
+      "id": 6,
+      "nombre": "Daniel Novelo",
+      "telefono": "9997778888",
+      "fecha": "2026-11-05",
+      "hora": "10:30:00",
+      "estado": "Pendiente",
+      "servicios_id": 1,
+      "estatus": 1,
+      "created_at": "2026-11-02 16:05:14",
+      "updated_at": "2026-11-02 16:05:14"
+    },
+    {
+      "id": 7,
+      "nombre": "H\u00e9ctor Cauich",
+      "telefono": "9999990000",
+      "fecha": "2026-11-05",
+      "hora": "12:00:00",
+      "estado": "Confirmada",
+      "servicios_id": 2,
+      "estatus": 1,
+      "created_at": "2026-11-02 16:05:14",
+      "updated_at": "2026-11-02 16:05:14"
+    },
+    {
+      "id": 8,
+      "nombre": "Emiliano Pech",
+      "telefono": "9972223333",
+      "fecha": "2026-11-06",
+      "hora": "15:00:00",
+      "estado": "Confirmada",
+      "servicios_id": 3,
+      "estatus": 1,
+      "created_at": "2026-11-02 16:05:14",
+      "updated_at": "2026-11-02 16:05:14"
+    },
+    {
+      "id": 9,
+      "nombre": "Ricardo G\u00f3ngora",
+      "telefono": "9994445555",
+      "fecha": "2026-11-06",
+      "hora": "18:00:00",
+      "estado": "Pendiente",
+      "servicios_id": 4,
+      "estatus": 1,
+      "created_at": "2026-11-02 16:05:14",
+      "updated_at": "2026-11-02 16:05:14"
+    },
+    {
+      "id": 10,
+      "nombre": "Sebasti\u00e1n Tuz",
+      "telefono": "9996667777",
+      "fecha": "2026-11-07",
+      "hora": "09:30:00",
+      "estado": "Confirmada",
+      "servicios_id": 5,
+      "estatus": 1,
+      "created_at": "2026-11-02 16:05:14",
+      "updated_at": "2026-11-02 16:05:14"
+    }
+  ]
+}
